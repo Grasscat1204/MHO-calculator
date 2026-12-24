@@ -350,7 +350,7 @@ html[data-skin=sky] .wt tr.on td{background:rgba(26,134,199,.08)}
 <div><span>코인 1개당</span><b id="cbPer">–</b></div>
 </div>
 <div class="ln"><span><svg class="ic" aria-hidden="true"><use href="#i-aka"/></svg>구매 플랜에 필요한 코인</span><b id="cbNeed">0</b></div>
-<div class="ln"><span><svg class="ic" aria-hidden="true"><use href="#i-aka"/></svg>보유 코인 (월정액 즉시 300 포함)</span><b id="cbOwn">0</b></div>
+<div class="ln"><span><svg class="ic" aria-hidden="true"><use href="#i-aka"/></svg>보유 코인 (패키지 즉시 코인 포함)</span><b id="cbOwn">0</b></div>
 <div class="ln"><span><svg class="ic" aria-hidden="true"><use href="#i-aka"/></svg>보유 + 사는 코인</span><b id="cbAvail">0</b></div>
 <div class="ln"><span id="cbLeftL">남는 코인</span><b id="cbLeft">0</b></div>
 <button type="button" class="btn add" id="cbAuto" style="width:100%;margin-top:12px">부족한 만큼 코인 상품 자동 담기</button>
@@ -377,7 +377,7 @@ html[data-skin=sky] .wt tr.on td{background:rgba(26,134,199,.08)}
 <textarea id="jText" rows="5" spellcheck="false" aria-label="프리셋 JSON"></textarea>
 <div class="bar-tools"><button class="btn add" type="button" id="jLoad">붙여넣은 JSON 불러오기</button><span class="note" id="jMsg" role="status"></span></div>
 </details>
-<div class="flt plsub" id="plSub"><button type="button" data-pl="pkg" aria-pressed="true"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="9" width="17" height="11.5" rx="1.5" fill="#dc2626"/><rect x="2.5" y="7" width="19" height="4" rx="1" fill="#ef4444"/><rect x="10.8" y="7" width="2.4" height="13.5" fill="#facc15"/><path d="M12 7C10 3.5 6.5 3.8 7 6c.3 1.2 2.5 1.2 5 1zM12 7c2-3.5 5.5-3.2 5-1-.3 1.2-2.5 1.2-5 1z" fill="#facc15"/></svg>패키지</button><button type="button" data-pl="bp" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c1 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-3 1.6-4.4 2.6-5.8.3 1.6 1 2.6 2 3C10.6 7.7 11 5 12 2.5z" fill="#f97316"/><path d="M12 11.5c.7 1.8 2.8 2.7 2.8 5.1a2.8 2.8 0 0 1-5.6 0c0-1.5 1-2.2 1.5-3 .2.7.5 1.1 1 1.3-.2-1.3 0-2.4.3-3.4z" fill="#fde047"/></svg>시즌 패스</button><button type="button" data-pl="cg" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6.5h8l-1.2 2.2c3.4 1.6 5.7 4.8 5.7 8.1 0 2.6-2.2 4.2-8.5 4.2s-8.5-1.6-8.5-4.2c0-3.3 2.3-6.5 5.7-8.1z" fill="#dc2626"/><path d="M8 6.5 6.6 3.6c1.8.6 3.6.6 5.4 0 1.8.6 3.6.6 5.4 0L16 6.5z" fill="#ef4444"/><rect x="7.6" y="7.6" width="8.8" height="1.6" rx=".8" fill="#facc15"/><circle cx="12" cy="15.2" r="2.1" fill="#facc15"/></svg>연속 선물 팩</button><button type="button" data-pl="ts" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8.5" fill="#f59e0b"/><circle cx="12" cy="13" r="6.6" fill="#fff7ed"/><path d="M12 8.6V13l3 2" fill="none" stroke="#b45309" stroke-width="1.8" stroke-linecap="round"/><rect x="9.5" y="2.2" width="5" height="2.4" rx="1" fill="#b45309"/></svg>타임 세일 팩</button><button type="button" data-pl="cp" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.9" fill="#a16207"/><circle cx="6.4" cy="10.6" r="2" fill="#a16207"/><circle cx="9.7" cy="6.8" r="2" fill="#a16207"/><circle cx="14.3" cy="6.8" r="2" fill="#a16207"/><circle cx="17.6" cy="10.6" r="2" fill="#a16207"/></svg>동반자 보물</button><button type="button" data-pl="en" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c2.6 3.6 6.5 7 6.5 12a6.5 6.5 0 0 1-13 0C5.5 9 9.4 5.6 12 2z" fill="#65a30d"/><path d="M12 7.5c1.6 2.3 3.6 4.4 3.6 7.3a3.6 3.6 0 0 1-7.2 0c0-2.9 2-5 3.6-7.3z" fill="#bef264"/><path d="M12.6 10.5 10.4 15h1.9l-.8 3.2 2.6-4.6h-2z" fill="#3f6212"/></svg>에너지 충전</button><button type="button" data-pl="sk" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3.5 3 6.5l2.2 4.2 2.3-1.1V20.5h9V9.6l2.3 1.1L21 6.5l-5.5-3c-.6 1.6-1.9 2.5-3.5 2.5S9.1 5.1 8.5 3.5z" fill="#6366f1"/><path d="M8.5 3.5c.6 1.6 1.9 2.5 3.5 2.5s2.9-.9 3.5-2.5" fill="none" stroke="#c7d2fe" stroke-width="1.2"/></svg>덧입기</button><button type="button" data-pl="cu" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#0ea5e9"/><path d="M12 7v10M7 12h10" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>직접 추가</button></div>
+<div class="flt plsub" id="plSub"><button type="button" data-pl="pkg" aria-pressed="true"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="9" width="17" height="11.5" rx="1.5" fill="#dc2626"/><rect x="2.5" y="7" width="19" height="4" rx="1" fill="#ef4444"/><rect x="10.8" y="7" width="2.4" height="13.5" fill="#facc15"/><path d="M12 7C10 3.5 6.5 3.8 7 6c.3 1.2 2.5 1.2 5 1zM12 7c2-3.5 5.5-3.2 5-1-.3 1.2-2.5 1.2-5 1z" fill="#facc15"/></svg>패키지</button><button type="button" data-pl="bp" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c1 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-3 1.6-4.4 2.6-5.8.3 1.6 1 2.6 2 3C10.6 7.7 11 5 12 2.5z" fill="#f97316"/><path d="M12 11.5c.7 1.8 2.8 2.7 2.8 5.1a2.8 2.8 0 0 1-5.6 0c0-1.5 1-2.2 1.5-3 .2.7.5 1.1 1 1.3-.2-1.3 0-2.4.3-3.4z" fill="#fde047"/></svg>시즌 패스</button><button type="button" data-pl="hb" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h8l-1.5 2.5C18 11 19.5 14 19 17c-.5 3-3.5 4-7 4s-6.5-1-7-4c-.5-3 1-6 4.5-7.5z" fill="#dc2626"/><path d="M8 7c0-2 1.5-3.5 4-3.5S16 5 16 7" fill="none" stroke="#facc15" stroke-width="1.6"/><circle cx="12" cy="15" r="2.2" fill="#facc15"/></svg>홍백 복주머니</button><button type="button" data-pl="lk" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2" fill="#d97706"/><rect x="3.5" y="5" width="17" height="4.5" rx="2" fill="#b45309"/><rect x="7" y="3" width="2" height="4" rx="1" fill="#78350f"/><rect x="15" y="3" width="2" height="4" rx="1" fill="#78350f"/><path d="M8 14.5l2.6 2.6L16.2 11.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>행운맞이 출석</button><button type="button" data-pl="cp" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.9" fill="#a16207"/><circle cx="6.4" cy="10.6" r="2" fill="#a16207"/><circle cx="9.7" cy="6.8" r="2" fill="#a16207"/><circle cx="14.3" cy="6.8" r="2" fill="#a16207"/><circle cx="17.6" cy="10.6" r="2" fill="#a16207"/></svg>동반자 보물</button><button type="button" data-pl="en" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c2.6 3.6 6.5 7 6.5 12a6.5 6.5 0 0 1-13 0C5.5 9 9.4 5.6 12 2z" fill="#65a30d"/><path d="M12 7.5c1.6 2.3 3.6 4.4 3.6 7.3a3.6 3.6 0 0 1-7.2 0c0-2.9 2-5 3.6-7.3z" fill="#bef264"/><path d="M12.6 10.5 10.4 15h1.9l-.8 3.2 2.6-4.6h-2z" fill="#3f6212"/></svg>에너지 충전</button><button type="button" data-pl="sk" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3.5 3 6.5l2.2 4.2 2.3-1.1V20.5h9V9.6l2.3 1.1L21 6.5l-5.5-3c-.6 1.6-1.9 2.5-3.5 2.5S9.1 5.1 8.5 3.5z" fill="#6366f1"/><path d="M8.5 3.5c.6 1.6 1.9 2.5 3.5 2.5s2.9-.9 3.5-2.5" fill="none" stroke="#c7d2fe" stroke-width="1.2"/></svg>덧입기</button><button type="button" data-pl="cu" aria-pressed="false"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#0ea5e9"/><path d="M12 7v10M7 12h10" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>직접 추가</button></div>
 <div id="plPkg">
 <h2>전체 효율표</h2>
 <p class="note">한정 1회당 가격이 싼 순서예요. 효율은 6,480 결제 후 직접 교환(코인 150개 = 1회) 대비 배수예요. 루타 코인은 150개 = 1회로 환산했어요.</p>
@@ -453,9 +453,54 @@ html[data-skin=sky] .wt tr.on td{background:rgba(26,134,199,.08)}
 <div class="ln"><span>전체 효율표에 넣으면</span><b id="tsRk">–</b></div>
 <p class="note" style="margin-top:10px">한정 1회당 가격은 ₩1,400 ÷ 특별 모집권 10장이에요. 붓과 제니는 가격에 넣지 않았어요. 구성은 게임 화면(2026년 11월 27일) 기준이에요.</p>
 </div>
+<div id="plLk" hidden>
+<h2>행운맞이 출석 보너스</h2>
+<p class="note">기간 한정 ₩5,700 상품이에요 (1월 8일쯤까지). 사면 아카하네 코인 240과 특별 모집권 1장을 바로 받고, 7일 동안 출석하면 매일 보상을 받아요.</p>
+<label class="fbx"><input type="checkbox" id="lkInc"><span><b>구매 플랜에 포함</b> <small>영수증에 행운맞이 출석 보너스 내역으로 들어가고, 코인 240은 보유 코인에 더해져요</small></span></label>
+<div class="res" style="margin-top:12px">
+<div class="hl"><span>결제 금액</span><b>₩5,700</b></div>
+<div class="hl"><span><svg class="ic" aria-hidden="true"><use href="#i-lim"/></svg>특별 모집권</span><b>5장</b></div>
+<div class="hl"><span>한정 뽑기 환산</span><b>6.6회</b></div>
+<div class="hl"><span>한정 1회당 가격</span><b id="lkPer">–</b></div>
+<div><span>효율 (직접 교환 대비)</span><b id="lkEff">–</b></div>
+<div><span>전체 효율표에 넣으면</span><b id="lkRk">–</b></div>
+<div><span><svg class="ic" aria-hidden="true"><use href="#i-std"/></svg>상시 모집권</span><b>3장</b></div>
+<div><span>제니</span><b>26,400</b></div>
+</div>
+<div class="scroll" style="margin-top:12px"><table class="wt"><thead><tr><th>시점</th><th>보상</th></tr></thead><tbody>
+<tr><td>구매 즉시</td><td>아카하네 코인 240 · 특별 모집권 1</td></tr>
+<tr><td>1 · 3 · 5 · 7일차</td><td>특별 모집권 1</td></tr>
+<tr><td>2 · 4 · 6일차</td><td>상시 모집권 1 · 제니 8,800</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:10px">한정 뽑기 환산은 특별 모집권 5장 + 코인 240(150개 = 1회)이에요. 상시권과 제니는 가격에 넣지 않았어요. 구성은 게임 화면(2026년 12월 25일) 기준이에요.</p>
+</div>
+<div id="plHb" hidden>
+<h2>홍백 복주머니</h2>
+<p class="note">기간 한정이에요 (1월 8일쯤까지). 붉은 복주머니는 기간 중 1회 무료, 하얀 복주머니는 ₩22,000에 기간 중 3회까지 살 수 있어요. 어느 쪽이든 특별 모집권이 나와요.</p>
+<label class="fbx"><input type="checkbox" id="hbRed"><span><b>붉은 복주머니 (무료) 포함</b> <small>특별 모집권 1장 60% · 5장 39% · 10장 1% · 기대값 2.65장</small></span></label>
+<div class="estep" style="margin-top:12px"><button type="button" id="hbMinus" aria-label="하얀 복주머니 줄이기">−</button><div><span id="hbN">안 삼</span><small>하얀 복주머니 구매 횟수 (최대 3)</small></div><button type="button" id="hbPlus" aria-label="하얀 복주머니 늘리기">+</button></div>
+<div class="res" style="margin-top:12px">
+<div class="hl"><span>결제 금액</span><b id="hbPay">₩0</b></div>
+<div class="hl"><span><svg class="ic" aria-hidden="true"><use href="#i-lim"/></svg>특별 모집권 (기대값)</span><b id="hbLim">0장</b></div>
+<div class="hl"><span>한정 1회당 가격</span><b id="hbPer">–</b></div>
+<div><span>효율 (직접 교환 대비)</span><b id="hbEff">–</b></div>
+<div><span>결제 진행도 가산</span><b id="hbProg">0코인</b></div>
+<div><span>효율표 순위</span><b id="hbRk">–</b></div>
+</div>
+<h2 style="font-size:18px;margin-top:18px">구매 횟수별 효율</h2>
+<div class="scroll"><table class="wt"><thead><tr><th>하얀</th><th class="num">누적 결제</th><th class="num">누적 기대</th><th class="num">평균 1회당</th><th class="num">평균 효율</th><th class="num">이번 회차만</th><th class="num">회차 1회당</th><th class="num">효율표 순위</th></tr></thead><tbody id="hbTbl"></tbody></table></div>
+<p class="note" style="margin-top:10px">평균은 1회째부터 그 회차까지 산 전체 기준이고, "이번 회차만"은 그 회차 한 번을 더 살 때 늘어나는 기대값이에요. 3회째는 보정 덕분에 기대값이 21.55장으로 올라가서 가장 효율이 좋아요. 붉은 복주머니(무료)는 빼고 계산했어요.</p>
+<h2 style="font-size:18px;margin-top:18px">하얀 복주머니 확률</h2>
+<div class="scroll"><table class="wt"><thead><tr><th>보상</th><th class="num">기본 확률</th><th class="num">3회째 보정</th></tr></thead><tbody>
+<tr><td>특별 모집권 ×15 (3등)</td><td class="num">60%</td><td class="num">–</td></tr>
+<tr><td>특별 모집권 ×25 (2등)</td><td class="num">39%</td><td class="num">97.5%</td></tr>
+<tr><td>특별 모집권 ×50 (1등)</td><td class="num">1%</td><td class="num">2.5%</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:10px">1회째와 2회째에 모두 15장이 나오면 3회째는 25장 이상이 확정돼요 (3회째 보정). 기대값은 1회 19.25장, 2회 38.5장, 3회 60.05장이에요. 하얀 복주머니는 1회 살 때마다 월정액 플랜 특전 · 일일 결제 · 누적 결제 보너스 등의 결제 진행도에 980코인이 더해져서, 시즌 결제 · 월간 결제 보너스 계산에도 넣었어요. 구성은 게임 화면(2026년 12월 25일) 기준이에요.</p>
+</div>
 <div id="plBp" hidden>
 <h2>시즌 패스 (화로) 택 1</h2>
-<p class="note">이번 시즌은 활활 화로(SSR 동반자 이스타브)로 12월 24일까지예요. 시즌마다 하나만 살 수 있고, 고른 패스는 영수증에 바로 들어가요. 패스를 안 사도 활활 화로 Lv60이면 이스타브를 무료로 받아요.</p>
+<p class="note">이번 시즌은 활활 화로(SSR 동반자 베로다 · 돌격형)로 1월 22일까지예요. 시즌마다 하나만 살 수 있고, 고른 패스는 영수증에 바로 들어가요. 패스를 안 사도 활활 화로 Lv60이면 베로다를 무료로 받고, 활약도로 모은 기어로 SSR 동반자를 교환할 수도 있어요.</p>
 <div class="seg" id="bp"></div>
 </div>
 <div id="plSk" hidden>
@@ -548,7 +593,7 @@ html[data-skin=sky] .wt tr.on td{background:rgba(26,134,199,.08)}
 <div class="ln"><span><svg class="ic" aria-hidden="true"><use href="#i-aka"/></svg>필요 아카하네 코인</span><b id="rCoin">0</b></div>
 <div class="field"><label for="own"><svg class="ic" aria-hidden="true"><use href="#i-aka"/></svg>보유 아카하네 코인</label><input type="number" id="own" min="0" step="10"></div>
 <div class="ln"><span><svg class="ic" aria-hidden="true"><use href="#i-aka"/></svg>사는 코인 (코인 구매 탭)</span><b id="rBuy">0</b></div>
-<div class="ln" id="rFreeL" hidden><span><svg class="ic" aria-hidden="true"><use href="#i-aka"/></svg>패키지로 받는 코인 (월정액 즉시)</span><b id="rFree">0</b></div>
+<div class="ln" id="rFreeL" hidden><span><svg class="ic" aria-hidden="true"><use href="#i-aka"/></svg>패키지로 받는 코인 (월정액 · 출석 보너스 즉시)</span><b id="rFree">0</b></div>
 <div class="ln"><span><svg class="ic" aria-hidden="true"><use href="#i-aka"/></svg>구매 후 남는 코인</span><b id="rLeft">0</b></div>
 <div class="ln warn" id="rShort" hidden><span>코인이 부족해요 <button type="button" class="lk" id="goCoin">코인 구매 ›</button></span><b id="rShortV"></b></div>
 <div class="ln"><span>한정 뽑기 환산</span><b id="rPull">0회</b></div>
@@ -659,7 +704,7 @@ html[data-skin=sky] .wt tr.on td{background:rgba(26,134,199,.08)}
 <div><span>세 의상 모두 획득 확률</span><b id="wAll">0%</b></div>
 </div>
 <div class="ln"><span>모집권 1장당 가격 (평균)</span><b id="wPer">–</b></div>
-<div class="ln"><span>13회 전부 뽑기</span><b>4,740코인 · 특별 모집권 23장</b></div>
+<div class="ln"><span>13회 전부 뽑기</span><b id="wFullL">4,740코인 · 특별 모집권 23장</b></div>
 <p class="note" style="margin-top:10px">박스 전체로 보면 특별 모집권 1장에 약 <b id="wFull">–</b>이라 직접 교환(<b id="wDir">–</b>)보다 비싸요. 의상이 갖고 싶을 때만 뽑고, 무료 1회는 꼭 챙기세요. 확률은 공략 사이트(2026년 11월 2일 기준) 철벽의 맹세 수치로 시뮬레이션한 평균이에요. 픽업 기원(하얀 것도 좋아해 · 팬텀 로즈)도 보상 구성(13개, 특별 모집권 23장)과 비용이 같아서 같은 확률로 계산했고, 픽업 기원은 픽업 기원 방울(1개 = 코인 10개)을 써요. 기원이 바뀌면 보상과 비용도 달라질 수 있어요.</p>
 </div>
 </div>
@@ -704,7 +749,7 @@ html[data-skin=sky] .wt tr.on td{background:rgba(26,134,199,.08)}
 <div class="qv"><h3>26.11.26</h3><ul class="qul"><li>구매 플랜에 하위 탭 추가 (패키지&amp;코인 · 시즌 패스 · 동반자 보물 · 에너지 충전 · 덧입기)</li><li>하위 탭 아이콘 추가</li><li>패키지 탭 이름을 패키지&amp;코인으로, 효율표의 결제 분류·꼬리표를 코인 구매로 변경</li><li>에너지 충전 회차별 비용을 게임 화면으로 확인하고, 비용 고치기 메뉴 제거</li><li>시즌 패스 제목을 시즌 패스 (화로) 택 1로 변경, 하위 탭 상단 간격 정리</li><li>문의 탭 추가</li><li>프리셋 이름 입력칸이 처음부터 열려 있던 오류 수정</li><li>영수증 추가 내역 줄바꿈 수정</li></ul></div>
 <div class="qv"><h3>26.11.27</h3><ul class="qul"><li>기원 탭에 팬텀 로즈(로제테스 여왕) 기원 추가</li><li>구매 플랜에 연속 선물 팩 하위 탭 추가</li><li>녹풍 팩을 진홍의 맹세 · 빙설의 춤 팩으로 교체</li><li>할인 덧입기 3종(화려한 무희 · 하늘을 가르는 날개깃 · 화사한 하늘의 공주) 추가</li><li>연속 선물 팩에 단계별 특별 모집권 · 루타 · 제니 수량 표시 추가</li><li>구매 플랜에 타임 세일 팩 하위 탭 추가</li><li>시즌 패스를 활활 화로(이스타브)로 변경</li><li>진행 중 픽업을 페스티벌 프레야 · 특별 모집 스티리아로 변경, 픽업 시뮬레이션에서 프레야 · 스티리아 픽업 선택 추가 (초상화 포함)</li></ul></div>
 <div class="qv"><h3>26.11.30</h3><ul class="qul"><li>코인 상품 첫 결제 이후 특가 보너스 반영 (980 → 1,100코인, 60 → 66코인)</li><li>문의 탭 수정 필요 사항 변경</li><li>프레야 · 스티리아 초상화 교체</li><li>코인 구매 탭 추가: 살 코인 상품을 담으면 영수증 실 결제 금액이 실제 코인 상품 가격으로 계산 (부족분 자동 담기)</li><li>연속 선물 팩 XVI단계가 마지막임을 표시</li><li>패키지&amp;코인 하위 탭 이름을 패키지로 변경</li><li>기본 프리셋 · 저장 프리셋을 누르면 부족한 코인만큼 코인 상품 자동 보충</li><li>예산으로 한 달 플랜 짜기 기능 추가 (예산 플랜 탭)</li><li>기본 프리셋 버튼에 코인 상품 포함 실 결제 금액 표시</li><li>초록 스킨 추가, 기본 스킨을 하늘색으로 변경</li><li>구매 플랜에 직접 추가 하위 탭 추가 (상품 구성을 넣어 효율 비교)</li><li>월정액 즉시 지급 아카하네 코인 300을 코인 계산에 반영 (코인으로 사는 팩에 먼저 쓰고, 남으면 뽑기 환산)</li><li>월 예산 플랜 결과에서 상품을 하나씩 빼고 다시 짜는 기능 추가 (뺀 상품 되돌리기)</li><li>월 예산 플랜에 1회성 상품 포함 체크리스트 추가 (초보자 팩 · 연속 선물 팩 · 동반자 보물 · 타임 세일 팩)</li><li>월 예산 플랜에 시즌 패스 우선 포함 선택 추가 (펑펑 화로 · 쾅쾅 화로)</li><li>예산 플랜 탭 이름을 월 예산 플랜으로, 금액 버튼을 누를 때마다 더해지게 변경 (+50만 · +100만 · 0원 초기화 추가)</li><li>직접 추가 가격 단위 기본값을 아카하네 코인으로 변경</li><li>직접 추가 상품을 프리셋에 저장, 예산 플랜에 포함 여부 선택 추가</li><li>저장 프리셋을 불러올 때 저장해 둔 코인 상품 구성을 그대로 유지</li><li>오른쪽 위 색상 스킨 선택 추가 (빨강 · 하늘색, 마지막 선택 기억)</li><li>코인 구매 탭 이름을 코인으로, 사이트 제목을 MHO 과금 플래너로 변경</li><li>예산 플랜에 초회 보너스 · 코인 효율 최대(6,480 1트럭만) 옵션 추가, 연속 선물 팩 회차 표시</li></ul></div>
-<div class="qv"><h3>26.12.25</h3><ul class="qul"><li>스킨 배경 캐릭터(유미아·프레야·스티리아·미도리)를 아래로 내리고 키워 얼굴이 잘 보이게 조정</li><li>기원 탭 맨 앞에 '하얀 것도 좋아해'(유미아 · 순백의 맹세) 픽업 기원 추가</li><li>보라 스킨(유미아) 추가, 기본 스킨을 보라로 변경</li><li>진행 중 픽업의 특별 모집을 유미아로 변경 (12월 25일 ~ 1월 22일)</li><li>픽업 시뮬레이션 특별 모집을 유미아로 변경 (초상화 포함)</li></ul></div>
+<div class="qv"><h3>26.12.25</h3><ul class="qul"><li>빙설의 춤 팩 판매 종료 → 순백의 한 송이 팩으로 교체</li><li>홍백 복주머니(붉은 · 하얀), 행운맞이 출석 보너스 추가</li><li>활활 화로: 동반자 베로다, 제니 640만, 쾅쾅 화로 +10레벨 보상(특별 1 · 상시 1 · 제니 70만) 반영</li><li>시즌 결제(누적 결제) · 월간 결제 보너스를 구매 플랜 추가 내역에 반영</li><li>할인 덧입기 3종(사나이의 특공복 · 폭염 배트 · 불꽃의 특공복) 추가, 지난 할인 종료</li><li>하얀 것도 좋아해 기원 보상 이름 게임 확률표대로 수정</li><li>시즌 패스 탭 설명을 활활 화로(베로다 · 1월 22일까지)로 수정</li><li>홍백 복주머니를 패키지 목록에서 빼고 구매 플랜 하위 탭으로 분리 (체크 · 횟수로 영수증에 포함, 예산 플랜 1회성 후보에도 추가)</li><li>행운맞이 출석 보너스도 패키지 목록에서 빼고 하위 탭으로 분리</li><li>홍백 복주머니 탭에 하얀 1 · 2 · 3회 구매 횟수별 누적 · 회차별 효율 표 추가</li><li>판매 끝난 연속 선물 팩 · 타임 세일 팩 하위 탭과 예산 플랜 후보에서 제거</li><li>스킨 배경 캐릭터(유미아·프레야·스티리아·미도리)를 아래로 내리고 키워 얼굴이 잘 보이게 조정</li><li>기원 탭 맨 앞에 '하얀 것도 좋아해'(유미아 · 순백의 맹세) 픽업 기원 추가</li><li>보라 스킨(유미아) 추가, 기본 스킨을 보라로 변경</li><li>진행 중 픽업의 특별 모집을 유미아로 변경 (12월 25일 ~ 1월 22일)</li><li>픽업 시뮬레이션 특별 모집을 유미아로 변경 (초상화 포함)</li></ul></div>
 </details>
 </div>
 </div>
@@ -740,7 +785,7 @@ html[data-skin=sky] .wt tr.on td{background:rgba(26,134,199,.08)}
 <label class="fbx"><input type="checkbox" id="budFirst"><span><b>초회 보너스 포함</b> <small>코인 상품 첫 결제 2배를 넣어 계산해요 (코인 구매 탭과 같은 설정)</small></span></label>
 <label class="fbx"><input type="checkbox" id="budTruck"><span><b>코인 효율 최대 (6,480 1트럭만 구매)</b> <small>코인은 가장 효율 좋은 6,480 상품으로만 사요. 남는 코인은 뽑기로 환산하고, 남는 예산으로 1트럭을 더 살 수 있으면 더 사요</small></span></label>
 <label class="fbx"><input type="checkbox" id="budCust"><span><b>직접 추가한 상품 포함</b> <small>구매 플랜 &gt; 직접 추가 탭에 넣은 상품도 후보에 넣어요</small></span></label>
-<div class="budbp budone" role="group" aria-label="1회성 상품 포함"><span>1회성 상품 포함</span><label><input type="checkbox" data-one="nb"> 초보자 팩 I·II·III</label><label><input type="checkbox" data-one="cg"> 연속 선물 팩</label><label><input type="checkbox" data-one="cp"> 동반자 보물</label><label><input type="checkbox" data-one="ts"> 타임 세일 팩</label><small style="flex-basis:100%">이미 샀거나 살 수 없는 상품은 체크를 끄세요.</small></div>
+<div class="budbp budone" role="group" aria-label="1회성 상품 포함"><span>1회성 상품 포함</span><label><input type="checkbox" data-one="nb"> 초보자 팩 I·II·III</label><label><input type="checkbox" data-one="cp"> 동반자 보물</label><label><input type="checkbox" data-one="hb"> 홍백 복주머니</label><label><input type="checkbox" data-one="lk"> 행운맞이 출석 보너스</label><small style="flex-basis:100%">이미 샀거나 살 수 없는 상품은 체크를 끄세요.</small></div>
 <div class="budbp" role="radiogroup" aria-label="시즌 패스 우선 포함"><span>시즌 패스 우선 포함</span><label><input type="radio" name="budBp" value="0"> 안 함</label><label><input type="radio" name="budBp" value="1"> 펑펑 화로 <small>(염가형)</small></label><label><input type="radio" name="budBp" value="2"> 쾅쾅 화로 <small>(전무풀돌)</small></label></div>
 <div class="budrow"><label for="budIn">한 달 예산 (원)</label><input type="number" id="budIn" min="0" step="1000" placeholder="예: 50000"><button type="button" class="btn add" id="budGo">플랜 짜기</button></div>
 <div class="budq" id="budQuick"></div>
@@ -762,11 +807,11 @@ const P=[
 ["진홍의 맹세-모집(대)","진홍",5980,0,55,0,0,228000,"공명의 결정 1 · 빛나는 붓 8 · 명석 1200",1],
 ["진홍의 맹세-모집(중)","진홍",2980,0,25,0,0,88000,"공명의 결정 1 · 빛나는 붓 4 · 명석 900",1],
 ["진홍의 맹세-육성 팩","진홍",1980,0,0,2000,0,288000,"프라임 베리 100 · 말 사료 42 · 명석 1200",1],
-["빙설의 춤-만남의 선물","빙설",0,0,1,0,0,0,"무료 · 기간 한정",1],
-["빙설의 춤-모집(소)","빙설",980,0,10,0,0,88000,"초록 이슬 500 · 맑은 호박 42 · 명석 600",1],
-["빙설의 춤-모집(대)","빙설",5980,0,55,0,0,228000,"공명의 결정 1 · 빛나는 붓 8 · 명석 1200",1],
-["빙설의 춤-모집(중)","빙설",2980,0,25,0,0,88000,"공명의 결정 1 · 빛나는 붓 4 · 명석 900",1],
-["빙설의 춤-육성 팩","빙설",1980,0,0,2000,0,288000,"프라임 베리 100 · 말 사료 42 · 명석 1200",1],
+["순백의 한 송이-만남의 선물","순백",0,0,1,0,0,0,"무료 · 기간 한정",1],
+["순백의 한 송이-모집(소)","순백",980,0,10,0,0,88000,"초록 이슬 500 · 맑은 호박 42 · 명석 600",1],
+["순백의 한 송이-모집(대)","순백",5980,0,55,0,0,228000,"공명의 결정 1 · 빛나는 붓 8 · 명석 1200",1],
+["순백의 한 송이-모집(중)","순백",2980,0,25,0,0,88000,"공명의 결정 1 · 빛나는 붓 4 · 명석 900",1],
+["순백의 한 송이-육성 팩","순백",1980,0,0,2000,0,288000,"프라임 베리 100 · 말 사료 42 · 명석 1200",1],
 ["주간 모집 셀렉트","주간",1280,0,10,450,0,28800,"",4],
 ["주간 모집 팩","주간",3280,0,30,0,10,88000,"초록 포션 80 · 푸른 깃털 16",4],
 ["월간 셀렉트","월간",1980,0,15,300,10,0,"",1],
@@ -786,15 +831,16 @@ const P=[
 ];
 const Z=[["주간 붓 셀렉트",300,0,40,640000,"주 1회",4,"빛나는 붓 40"],["월간 붓 셀렉트",980,0,150,2400000,"월 1회",1,"빛나는 붓 150"],["매주 무료",0,0,0,8800,"주 1회",4,"무료"],["시즌 상시 팩",0,0,0,8800,"무료",1,"무료"]];
 const CGS=[[1,0,1,0,0,0,""],[2,14500,5,680,0,0,""],[3,0,0,150,16800,0,""],[4,0,0,0,0,5,""],[5,28000,8,1280,0,0,""],[6,0,0,200,19800,0,""],[7,0,0,0,0,8,""],[8,44000,10,1980,0,0,""],[9,0,0,300,25800,0,""],[10,0,0,0,0,10,""],[11,75000,15,3280,0,0,""],[12,0,0,450,36800,0,""],[13,0,0,0,0,15,""],[14,141000,20,6480,0,0,""],[15,0,0,600,48000,0,""],[16,0,0,0,0,20,"공명의 결정 1"]];
+const CG_ON=false,TS_ON=false;
 const RN=["","I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV","XVI"];
 const cgUpTo=lv=>{const last=lv?1+3*lv:1;let o={pay:0,lim:0,ruta:0,zen:0,std:0,ex:0};CGS.forEach(x=>{if(x[0]<=last){o.pay+=x[1];o.lim+=x[2];o.ruta+=x[3];o.zen+=x[4];o.std+=x[5];if(x[6])o.ex++}});o.last=last;return o};
 const NB=[["초보자 팩 I","ruta",60,0,5],["초보자 팩 II","aka",60,0,5],["초보자 팩 III","aka",60,2,0]];
 const CP={price:28000,lim:15,ruta:1280,std:20,rw:[[1,"제니 1.68만",[1280,5,0]],[5,"상시권 1",[0,1,0]],[10,"상시권 1",[0,1,5]],[15,"상시권 1",[0,1,0]],[20,"상시권 1",[0,1,5]],[25,"상시권 1",[0,1,0]],[30,"상시권 1",[0,1,5]],[35,"상시권 1",[0,1,0]],[40,"상시권 1",[0,1,5]],[45,"상시권 1",[0,1,0]],[50,"상시권 1",[0,1,0]]]};
-const SK=[["화려한 무희","세트","엄선 시리즈 · 스티리아 전용",980,1200,1280,"12월 3일"],["하늘을 가르는 날개깃","무기","엄선 시리즈 · 활",220,300,300,"12월 3일"],["화사한 하늘의 공주","동반자","엄선 시리즈 · 지원형",280,500,360,"12월 3일"],["유앵 삼현산화","세트","엄선 시리즈",1280,500],["직화구이 빨간 태도","무기","넘치는 영감 · 태도",60,100],["바다향 버스터","무기","넘치는 영감",60,100],["구운 게 랜스","무기","넘치는 영감 · 랜스",60,100],["명인 앵견","무기","엄선 시리즈",300,300],["명탐정 루타슨","동반자","장난기 가득 · 교란형",180,200],["냥 팬텀","동반자","장난기 가득",180,200],["하늘 정찰대","동반자","장난기 가득",180,200],["식신-작은 벚꽃","동반자","엄선 시리즈",360,500],["냥태공","동반자","엄선 시리즈",360,500]];
-const SKN=[["로제테스 여왕","세트 · 2400점","기원 (팬텀 로즈)"],["로제테스의 맹세","무기 · 600점","기원 (팬텀 로즈)"],["로제테스 메이지","동반자 · 1000점","기원 (팬텀 로즈)"],["흑영 도사","세트 · 500점","첫 결제 보수"],["철벽의 패자","세트","기원"],["드림 허니","세트","누적 결제 보너스"],["스파이키 펑크","세트","일일 결제"],["철벽과 장창","무기","기원"],["드림 스틱","무기","누적 결제 보너스"],["창공의 철익","동반자","기원"],["드림 베이비","동반자","누적 결제 보너스"]];
+const SK=[["사나이의 특공복","세트","엔쇼우 전용",980,1200,1280,"12월 31일"],["폭염 배트","무기","대검 전용",680,300,980,"12월 31일"],["불꽃의 특공복","동반자","돌격형 전용",480,500,680,"12월 31일"],["화려한 무희","세트","엄선 시리즈 · 스티리아 전용",1280,1200],["하늘을 가르는 날개깃","무기","엄선 시리즈 · 활",300,300],["화사한 하늘의 공주","동반자","엄선 시리즈 · 지원형",360,500],["유앵 삼현산화","세트","엄선 시리즈",1280,500],["직화구이 빨간 태도","무기","넘치는 영감 · 태도",60,100],["바다향 버스터","무기","넘치는 영감",60,100],["구운 게 랜스","무기","넘치는 영감 · 랜스",60,100],["명인 앵견","무기","엄선 시리즈",300,300],["명탐정 루타슨","동반자","장난기 가득 · 교란형",180,200],["냥 팬텀","동반자","장난기 가득",180,200],["하늘 정찰대","동반자","장난기 가득",180,200],["식신-작은 벚꽃","동반자","엄선 시리즈",360,500],["냥태공","동반자","엄선 시리즈",360,500]];
+const SKN=[["순백의 맹세","세트 · 유미아 전용","기원 (하얀 것도 좋아해)"],["심판의 방패","무기 · 차지액스","기원 (하얀 것도 좋아해)"],["달걀 어택","동반자 · 돌격형","기원 (하얀 것도 좋아해)"],["바람을 읽는 정령","세트","시즌 결제 (누적 2,000코인)"],["로제테스 여왕","세트 · 2400점","기원 (팬텀 로즈)"],["로제테스의 맹세","무기 · 600점","기원 (팬텀 로즈)"],["로제테스 메이지","동반자 · 1000점","기원 (팬텀 로즈)"],["흑영 도사","세트 · 500점","첫 결제 보수"],["철벽의 패자","세트","기원"],["드림 허니","세트","누적 결제 보너스"],["스파이키 펑크","세트","일일 결제"],["철벽과 장창","무기","기원"],["드림 스틱","무기","누적 결제 보너스"],["창공의 철익","동반자","기원"],["드림 베이비","동반자","누적 결제 보너스"]];
 const S=[["주간 모집 세일 (300코인)",300,0,10,8800,"주 2회",8],["모집-셀렉션 (₩28,000)",0,28000,20,28800,"시즌 2회",2]];
-const B=[["선택 안 함",0,""],["펑펑 화로",14500,"SSR 동반자 이스타브 + 루타 680 즉시 · 레벨을 올리면 특별 모집권 · 공명의 결정 등"],["쾅쾅 화로",28000,"펑펑 화로 보상 전부 + 특별 보너스 즉시 + 레벨 +10으로 시작 · 직접 구매 가격 (정가 32,000)"],["쾅쾅 화로 (업그레이드)",32000,"펑펑 화로에서 쾅쾅 화로로 업그레이드 · 14,500 + 17,500 = 32,000원 · 직접 구매보다 4,000원 더 냄"]];
-const BP={lim:5,ruta:680,zen:4900000};
+const B=[["선택 안 함",0,""],["펑펑 화로",14500,"SSR 동반자 베로다 + 루타 680 즉시 · 레벨을 올리면 특별 모집권 5 · 공명의 결정 · 제니 640만 등 · 화로 Lv60이면 베로다 무료"],["쾅쾅 화로",28000,"펑펑 화로 보상 전부 + 베로다 초상화 즉시 + 레벨 +10 (특별 1 · 상시 1 · 기어 10 · 제니 70만 등) · 직접 구매 가격 (정가 32,000)"],["쾅쾅 화로 (업그레이드)",32000,"펑펑 화로에서 쾅쾅 화로로 업그레이드 · 14,500 + 17,500 = 32,000원 · 직접 구매보다 4,000원 더 냄"]];
+const BP={lim:5,ruta:680,zen:6400000,xLim:1,xStd:1,xZen:700000};
 const def={q:{"월정액 플랜":1},s:{},bp:1,own:0,p6480:141000,c6480:8080,iLim:0,iRuta:0,z:{},iInc:false,iPity:0,iG:false,iBan:0,iUsed:false,iOwn:0,iTgt:0,iAvg:62.5,view:"*",tab:"plan",first:false,eN:0,eDays:30,wN:1,eInc:true,wInc:true,cNow:0,cInc:true,eCost:[50,100,200,200,300],presets:[],pDef:true,nb:{},cpInc:false,cpRank:1,sk:{},skPt:{},skView:"won",mig:3,pkInf:true,pkTk:0};
 let st;
 try{let v=localStorage.getItem("mhoCalc2");if(v)st=Object.assign(structuredClone(def),JSON.parse(v));else{st=structuredClone(def);const o=JSON.parse(localStorage.getItem("mhoCalc")||"{}");if(o.presets)st.presets=o.presets}}catch(e){st=structuredClone(def)}
@@ -836,15 +882,18 @@ let bPay=0,bCoin=0,bBase=0,fCoin=0;P.map(item).forEach(it=>{const q=st.q[it.name
 let brush=0;Z.forEach(z=>{const q=(st.z||{})[z[0]]||0;if(!q)return;tot+=q*(z[1]?z[1]*r:z[2]);cash+=q*z[2];coin+=q*z[1];brush+=q*z[3];zen+=q*z[4]});
 S.forEach(s=>{const q=st.s[s[0]]||0;if(!q)return;tot+=q*(s[1]?s[1]*r:s[2]);cash+=q*s[2];coin+=q*s[1];std+=q*s[3];zen+=q*s[4]});
 NB.forEach(x=>{const q=(st.nb||{})[x[0]]||0;if(!q)return;if(x[1]==="aka"){tot+=q*x[2]*r;coin+=q*x[2]}else ruta-=q*x[2];lim+=q*x[3];std+=q*x[4]});
-const b=B[st.bp]||B[0];if(b[1]){tot+=b[1];cash+=b[1];lim+=BP.lim;ruta+=BP.ruta;zen+=BP.zen}
+const b=B[st.bp]||B[0];if(b[1]){tot+=b[1];cash+=b[1];lim+=BP.lim;ruta+=BP.ruta;zen+=BP.zen;if(st.bp>=2){lim+=BP.xLim;std+=BP.xStd;zen+=BP.xZen}}
 let ex="";const exl=(a,b)=>`<div class="ln"><span>${a}</span><b>${b}</b></div>`;
 if(st.eInc&&typeof eCalc==="function"){const e=eCalc();if(e.tot){ruta-=e.tot;ex+=exl("에너지 충전 · 하루 "+e.n+"회 × "+e.d+"일","루타 −"+N(e.tot)+" (≈"+W(e.tot*r)+")")}}
 if(st.wInc&&typeof wCalc==="function"){const w=wCalc();if(w.n){tot+=w.coin*r;coin+=w.coin;lim+=w.fc;ex+=exl("기원 · "+w.n+"회",(w.coin?"코인 "+N(w.coin)+" ("+W(w.coin*r)+")":"무료")+" · 모집권 약 "+N(w.fc,1)+"장")}}
 (st.cust||[]).forEach(c=>{const q=c.q|0;if(!q)return;if(c.cur==="aka")coin+=q*c.price;else{tot+=q*c.price;cash+=q*c.price}lim+=q*c.lim;ruta+=q*c.ruta;std+=q*c.std;zen+=q*c.zen;ex+=exl(esc(c.name)+(q>1?" ×"+q:""),(c.cur==="aka"?"코인 "+N(q*c.price):W(q*c.price))+(c.lim?" · 한정권 "+q*c.lim:"")+(c.ruta?" · 루타 "+N(q*c.ruta):""))});
-if(st.tsInc){tot+=1400;cash+=1400;lim+=10;brush+=4;zen+=16800;ex+=exl("타임 세일 팩","₩1,400 · 한정권 10 · 붓 4 · 제니 16,800")}
-{const lv=st.cg|0;if(lv){const g=cgUpTo(lv);tot+=g.pay;cash+=g.pay;lim+=g.lim;ruta+=g.ruta;std+=g.std;zen+=g.zen;ex+=exl("연속 선물 팩 · "+RN[g.last]+"단계까지",W(g.pay)+" · 한정권 "+g.lim+" · 루타 "+N(g.ruta)+" · 상시권 "+g.std+" · 제니 "+N(g.zen))}}
+if(st.lkInc){tot+=5700;cash+=5700;lim+=5;std+=3;zen+=26400;fCoin+=240;ex+=exl("행운맞이 출석 보너스","₩5,700 · 한정권 5 · 코인 240 · 상시권 3 · 제니 26,400")}
+if(st.hbRed){lim+=2.65;ex+=exl("홍백 복주머니 · 붉은 (무료)","모집권 기대 2.65장")}{const n=Math.max(0,Math.min(3,st.hbW|0));if(n){const l=[0,19.25,38.5,60.045][n];tot+=n*22000;cash+=n*22000;lim+=l;ex+=exl("홍백 복주머니 · 하얀 ×"+n,W(n*22000)+" · 모집권 기대 "+N(l,2)+"장")}}
+if(TS_ON&&st.tsInc){tot+=1400;cash+=1400;lim+=10;brush+=4;zen+=16800;ex+=exl("타임 세일 팩","₩1,400 · 한정권 10 · 붓 4 · 제니 16,800")}
+{const lv=CG_ON?st.cg|0:0;if(lv){const g=cgUpTo(lv);tot+=g.pay;cash+=g.pay;lim+=g.lim;ruta+=g.ruta;std+=g.std;zen+=g.zen;ex+=exl("연속 선물 팩 · "+RN[g.last]+"단계까지",W(g.pay)+" · 한정권 "+g.lim+" · 루타 "+N(g.ruta)+" · 상시권 "+g.std+" · 제니 "+N(g.zen))}}
 if(st.cpInc){tot+=CP.price;cash+=CP.price;lim+=CP.lim;ruta+=CP.ruta;std+=CP.std;ex+=exl("동반자 보물",W(CP.price)+" · 한정권 15 · 루타 1,280 · 상시권 20")}
 if(typeof skCalc==="function"){const k=skCalc();if(k.n){tot+=k.coin*r;coin+=k.coin;ex+=exl("덧입기 · "+k.n+"개","코인 "+N(k.coin)+" ("+W(k.coin*r)+")"+(k.pt?" · 수집 "+N(k.pt)+"점":""))}}
+{const paid=bBase+fCoin+980*Math.max(0,Math.min(3,st.hbW|0));if(paid>=300){zen+=100000;ex+=exl("월간 결제 보너스 (300코인 결제)","제니 100,000 · 만능 깨달음 티켓 30")}const SP=[[60,0,5,"상시권 5"],[300,0,0,"아이템"],[1000,5,0,"특별권 5"],[2000,0,0,"덧입기 바람을 읽는 정령"],[3000,5,0,"특별권 5"],[4000,0,0,"테두리"],[6000,0,0,"상시 SSR 동반자 선택 상자"]].filter(x=>paid>=x[0]);if(SP.length){SP.forEach(x=>{lim+=x[1];std+=x[2]});ex+=exl("시즌 결제 · 누적 "+N(paid)+"코인",SP.map(x=>x[3]).join(" · "))}}
 $("rExtra").innerHTML=ex?'<h2 style="margin-top:18px">추가 내역</h2>'+ex:"";
 tot=cash+bPay;const own=+st.own||0,avail=own+bCoin+fCoin,left=avail-coin,short=Math.max(0,-left),spare=Math.min(bCoin+fCoin,Math.max(0,left));
 const pulls=lim+(ruta+spare)/150;lastC={coin,own,bought:bCoin,base:bBase,short};
@@ -878,8 +927,8 @@ $("flt").addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(!b
 $("bp").addEventListener("change",e=>{st.bp=+e.target.value;calc()});
 ["own","p6480","c6480","iLim","iRuta","iPity","iBan","iOwn","iTgt","iAvg"].forEach(id=>{const el=$(id);el.value=st[id];el.addEventListener("input",()=>{st[id]=+el.value||0;id==="p6480"||id==="c6480"?rows():calc()})});
 ["iInc","iG","iUsed"].forEach(id=>{const el=$(id);el.checked=!!st[id];el.addEventListener("change",()=>{st[id]=el.checked;calc()})});
-const xOf=()=>({cuq:Object.fromEntries((st.cust||[]).filter(c=>c.q>0).map(c=>[c.name,c.q])),ts:!!st.tsInc,cg:st.cg|0,eN:st.eN|0,eDays:st.eDays|0||30,wN:st.wN|0,sk:{...(st.sk||{})},cpInc:!!st.cpInc});
-const xApply=p=>{st.eN=Math.max(0,Math.min((st.eCost||ECOST).length,p.eN|0));if(p.eDays)st.eDays=Math.max(1,Math.min(365,p.eDays|0));st.wN=Math.max(0,Math.min(13,p.wN|0));st.sk={};SK.forEach(x=>{if((p.sk||{})[x[0]])st.sk[x[0]]=1});st.cpInc=!!p.cpInc;st.cg=Math.max(0,Math.min(5,p.cg|0));st.tsInc=!!p.ts;(st.cust||[]).forEach(c=>c.q=Math.min(c.max,Math.max(0,((p.cuq||{})[c.name])|0)));st.eInc=true;st.wInc=true;syncX()};
+const xOf=()=>({cuq:Object.fromEntries((st.cust||[]).filter(c=>c.q>0).map(c=>[c.name,c.q])),ts:!!st.tsInc,lk:!!st.lkInc,hbR:!!st.hbRed,hbW:st.hbW|0,cg:st.cg|0,eN:st.eN|0,eDays:st.eDays|0||30,wN:st.wN|0,sk:{...(st.sk||{})},cpInc:!!st.cpInc});
+const xApply=p=>{st.eN=Math.max(0,Math.min((st.eCost||ECOST).length,p.eN|0));if(p.eDays)st.eDays=Math.max(1,Math.min(365,p.eDays|0));st.wN=Math.max(0,Math.min(13,p.wN|0));st.sk={};SK.forEach(x=>{if((p.sk||{})[x[0]])st.sk[x[0]]=1});st.cpInc=!!p.cpInc;st.cg=Math.max(0,Math.min(5,p.cg|0));st.tsInc=!!p.ts;st.lkInc=!!p.lk;st.hbRed=!!p.hbR;st.hbW=Math.max(0,Math.min(3,p.hbW|0));(st.cust||[]).forEach(c=>c.q=Math.min(c.max,Math.max(0,((p.cuq||{})[c.name])|0)));st.eInc=true;st.wInc=true;syncX()};
 $("pPass").onclick=()=>{st.q={"월정액 플랜":1};st.s={};st.z={};st.nb={};st.bp=1;xApply({});coinRefill()};
 $("pWeek").onclick=()=>{st.q={"월정액 플랜":1,"주간 셀렉트":4,"한정 주간 모집 세일":4,"주간 성장 지원":4,"주간 모집 셀렉트":4};st.s={};st.z={};st.nb={};st.bp=2;xApply({});coinRefill()};
 const totOf=p=>{const c=presetCost(p);return W(c.t)+" · 한정 "+N(c.pl,1)+"회"};
@@ -931,7 +980,8 @@ $("eCostIn").addEventListener("input",e=>{const i=e.target.dataset.c;if(i==null)
 $("eCostReset").onclick=()=>{st.eCost=ECOST.slice();eCostUI();energy()};
 eCostUI();energy();
 const WB=[0,6,12,12,24,24,48,48,48,48,68,68,68];
-const WRN={white:["순백의 맹세 (유미아 의상)","심판의 방패 (차지액스 무기 외형)","달걀 어택 (돌격형 동반자 의상)","특별 모집권 ×5","특별 모집권 ×4","초상화 프레임","초상화","스탬프","특별 모집권 ×2","특별 모집권 ×1"],rose:["로제테스 여왕 (프레야 의상)","로제테스의 맹세 (무기 외형)","로제테스 메이지 (동반자 의상)","특별 모집권 ×5","특별 모집권 ×4","칠흑의 가시 (초상화 프레임)","침묵의 가시 (초상화)","전투 태세 (스탬프)","특별 모집권 ×2","특별 모집권 ×1"],iron:["아케니아 의상 (철벽의 패자)","랜스 무기 외형","서포트 동반자 의상","특별 모집권 ×5","특별 모집권 ×4","아이콘 테두리","아이콘","스탬프","특별 모집권 ×2","특별 모집권 ×1"]},WBT={white:["하얀 것도 좋아해","순백의 맹세","픽업 기원 · 2026년 12월 25일 (금) 05:00 ~ 2027년 1월 22일 (금) 11:59 · 픽업 기원 방울 사용"],rose:["팬텀 로즈","로제테스 여왕","픽업 기원 · ~ 2027년 1월 22일 (금) 11:59 · 픽업 기원 방울 사용"],iron:["철벽의 맹세","아케니아 의상","일반 기원 · 일반 기원의 종 사용"]};
+const WRC={white:[1,1,1,2,2,1,1,1,2,1],rose:[1,1,1,2,2,1,1,1,2,1],iron:[1,1,1,2,2,1,1,1,2,1]};
+const WRN={white:["순백의 맹세 (유미아 의상)","심판의 방패 (차지액스 무기 외형)","달걀 어택 (돌격형 동반자 의상)","특별 모집권 ×5","특별 모집권 ×4","하얀 관 (테두리)","베일 같은 흰색 (초상화)","무리 (스탬프)","특별 모집권 ×2","특별 모집권 ×1"],rose:["로제테스 여왕 (프레야 의상)","로제테스의 맹세 (무기 외형)","로제테스 메이지 (동반자 의상)","특별 모집권 ×5","특별 모집권 ×4","칠흑의 가시 (초상화 프레임)","침묵의 가시 (초상화)","전투 태세 (스탬프)","특별 모집권 ×2","특별 모집권 ×1"],iron:["아케니아 의상 (철벽의 패자)","랜스 무기 외형","서포트 동반자 의상","특별 모집권 ×5","특별 모집권 ×4","아이콘 테두리","아이콘","스탬프","특별 모집권 ×2","특별 모집권 ×1"]},WBT={white:["하얀 것도 좋아해","순백의 맹세","픽업 기원 · 2026년 12월 25일 (금) 05:00 ~ 2027년 1월 22일 (금) 11:59 · 픽업 기원 방울 사용"],rose:["팬텀 로즈","로제테스 여왕","픽업 기원 · ~ 2027년 1월 22일 (금) 11:59 · 픽업 기원 방울 사용"],iron:["철벽의 맹세","아케니아 의상","일반 기원 · 일반 기원의 종 사용"]};
 const WR=[["아케니아 의상 (철벽의 패자)",1,.6,0,1],["랜스 무기 외형",1,.6,0,1],["서포트 동반자 의상",1,1.8,0,1],["특별 모집권 ×5",2,2,5,0],["특별 모집권 ×4",2,5,4,0],["아이콘 테두리",1,8,0,0],["아이콘",1,12,0,0],["스탬프",1,20,0,0],["특별 모집권 ×2",2,10,2,0],["특별 모집권 ×1",1,40,1,0]];
 let WS=null;
 const wSim=()=>{const pool=[];WR.forEach((r,i)=>{for(let k=0;k<r[1];k++)pool.push({i,w:r[2]/r[1],fc:r[3],sk:r[4]})});const T=20000,fc=new Array(14).fill(0),ark=new Array(14).fill(0),all=new Array(14).fill(0);let seed=12345;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
@@ -944,7 +994,7 @@ const coin=bells*10,fcE=WS.fc[n];
 $("wN").textContent=n;$("wMinus").disabled=n<=0;$("wPlus").disabled=n>=13;
 $("wCoin").textContent=N(coin);$("wWon").textContent=W(coin*r);$("wBell").textContent=N(bells)+"개";
 $("wFc").textContent=N(fcE,1)+"장";$("wArk").textContent=N(WS.ark[n]*100,1)+"%";$("wAll").textContent=N(WS.all[n]*100,1)+"%";
-$("wPer").textContent=coin&&fcE?W(coin*r/fcE):(n?"무료":"–");$("wFull").textContent=W(4740*r/23);$("wDir").textContent=W(150*r);save();if(st.wInc)calc()}
+$("wPer").textContent=coin&&fcE?W(coin*r/fcE):(n?"무료":"–");{const tk=WR.reduce((a,x)=>a+x[1]*x[3],0);$("wFull").textContent=W(4740*r/tk);$("wFullL")&&($("wFullL").textContent="4,740코인 · 특별 모집권 "+tk+"장")}$("wDir").textContent=W(150*r);save();if(st.wInc)calc()}
 $("wMinus").onclick=()=>{st.wN=Math.max(0,(st.wN|0)-1);wish()};
 $("wPlus").onclick=()=>{st.wN=Math.min(13,(st.wN|0)+1);wish()};
 $("wSlots").addEventListener("click",e=>{const b=e.target.closest("[data-w]");if(!b)return;const i=+b.dataset.w;st.wN=(st.wN===i)?i-1:i;wish()});
@@ -965,7 +1015,7 @@ $("wsReset").onclick=()=>{wsNew();const s_=$("wsStage");s_.className="wstage";s_
 const wsSub=k=>{st.wSub=k==="sim"?"sim":"calc";$("wiCalc").hidden=st.wSub!=="calc";$("wiSim").hidden=st.wSub!=="sim";document.querySelectorAll("#wiSub [data-ws]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.ws===st.wSub));if(st.wSub==="sim")wsRender();save()};
 $("wiSub").addEventListener("click",e=>{const b=e.target.closest("[data-ws]");if(b)wsSub(b.dataset.ws)});
 wsSub("calc");
-const wBanSet=k=>{st.wBan=["white","rose","iron"].includes(k)?k:"white";WR.forEach((x,i)=>x[0]=WRN[st.wBan][i]);const t=WBT[st.wBan];$("wTitle").textContent="기원 · "+t[0];$("wDate").textContent=t[2];document.querySelectorAll(".wBellN").forEach(e=>e.textContent=st.wBan==="iron"?"일반 기원의 종":"픽업 기원 방울");$("wsTitle").textContent="기원 시뮬레이션 · "+t[0];document.querySelectorAll(".wCore").forEach(e=>e.textContent=t[1]);document.querySelectorAll("#wBan [data-wb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.wb===st.wBan));wsNew();const s_=$("wsStage");s_.className="wstage";s_.innerHTML='<div class="wsph">기원 버튼을 눌러 보세요</div>';wish();if(st.wSub==="sim")wsRender();save()};
+const wBanSet=k=>{st.wBan=["white","rose","iron"].includes(k)?k:"white";WR.forEach((x,i)=>{x[0]=WRN[st.wBan][i];x[1]=(WRC[st.wBan]||WRC.iron)[i]});WS=null;const t=WBT[st.wBan];$("wTitle").textContent="기원 · "+t[0];$("wDate").textContent=t[2];document.querySelectorAll(".wBellN").forEach(e=>e.textContent=st.wBan==="iron"?"일반 기원의 종":"픽업 기원 방울");$("wsTitle").textContent="기원 시뮬레이션 · "+t[0];document.querySelectorAll(".wCore").forEach(e=>e.textContent=t[1]);document.querySelectorAll("#wBan [data-wb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.wb===st.wBan));wsNew();const s_=$("wsStage");s_.className="wstage";s_.innerHTML='<div class="wsph">기원 버튼을 눌러 보세요</div>';wish();if(st.wSub==="sim")wsRender();save()};
 $("wBan").addEventListener("click",e=>{const b=e.target.closest("[data-wb]");if(b)wBanSet(b.dataset.wb)});
 if(st.wBanV!==2){st.wBanV=2;st.wBan="white"}wBanSet(st.wBan||"white");
 let PK=null;
@@ -1031,6 +1081,12 @@ $("cuForm").onsubmit=e=>{e.preventDefault();const v=id=>Math.max(0,+$(id).value|
 if(!c.lim&&!c.ruta){$("cuMsg").textContent="특별 모집권이나 루타 코인을 넣어야 효율을 계산할 수 있어요.";return}
 st.cust=[...(st.cust||[]),c];["cuName","cuPrice","cuLim","cuRuta","cuStd","cuZen","cuMax"].forEach(id=>$(id).value="");$("cuMsg").textContent=name+"을(를) 추가했어요.";save();cuR()};
 $("cuList").addEventListener("click",e=>{const x=e.target.closest("[data-x]");if(x){st.cust.splice(+x.dataset.x,1);save();cuR();calc();return}const st_=e.target.closest("[data-cu]"),b=e.target.closest("button");if(!st_||!b)return;const c=st.cust[+st_.dataset.cu],up=b===st_.lastElementChild;c.q=Math.max(0,Math.min(c.max,(c.q|0)+(up?1:-1)));save();cuR();calc()});
+const HBE=[0,19.25,38.5,60.045],HBR=2.65;
+function hbR(){const n=Math.max(0,Math.min(3,st.hbW|0)),pay=n*22000,l=HBE[n]+(st.hbRed?HBR:0),per=l?pay/l:0,dir=150*rate();$("hbRed").checked=!!st.hbRed;$("hbN").textContent=n?n+"회":"안 삼";$("hbMinus").disabled=!n;$("hbPlus").disabled=n>=3;$("hbPay").textContent=W(pay);$("hbLim").textContent=N(l,2)+"장";$("hbPer").textContent=l?(pay?W(per):"무료"):"–";$("hbEff").textContent=per?N(dir/per,2)+"배":(l?"무료":"–");$("hbProg").textContent=N(n*980)+"코인";const all=P.map(item).filter(x=>x.pay>0&&x.type!=="결제").sort((a,b)=>a.per-b.per),wp=22000/(60.045/3);$("hbRk").textContent=pay?(all.filter(x=>x.per<per).length+1)+"위 / "+(all.length+1)+"개":"–";{const rk=v=>(all.filter(x=>x.per<v).length+1)+"위";$("hbTbl").innerHTML=[1,2,3].map(k=>{const c=HBE[k],m=c-HBE[k-1],ap=22000*k/c,mp=22000/m;return `<tr class="${k===n?"on":""}"><td>${k}회</td><td class="num">${W(22000*k)}</td><td class="num">${N(c,2)}장</td><td class="num">${W(ap)}</td><td class="num">${N(dir/ap,2)}배</td><td class="num">+${N(m,2)}장</td><td class="num">${W(mp)}</td><td class="num">${rk(ap)}</td></tr>`}).join("")}0}
+$("hbRed").onchange=e=>{st.hbRed=e.target.checked;hbR();calc()};
+$("hbMinus").onclick=()=>{st.hbW=Math.max(0,(st.hbW|0)-1);hbR();calc()};$("hbPlus").onclick=()=>{st.hbW=Math.min(3,(st.hbW|0)+1);hbR();calc()};
+function lkR(){const pl=5+240/150,per=5700/pl,dir=150*rate();$("lkInc").checked=!!st.lkInc;$("lkPer").textContent=W(per);$("lkEff").textContent=N(dir/per,2)+"배";const all=P.map(item).filter(x=>x.pay>0&&x.type!=="결제").sort((a,b)=>a.per-b.per);$("lkRk").textContent=(all.filter(x=>x.per<per).length+1)+"위 / 유료 "+(all.length+1)+"개"}
+$("lkInc").onchange=e=>{st.lkInc=e.target.checked;calc()};
 function tsR(){const per=140,dir=150*rate();$("tsEff").textContent=N(dir/per,2)+"배";const all=P.map(item).filter(x=>x.pay>0&&x.type!=="결제").sort((a,b)=>a.per-b.per);$("tsRk").textContent=(all.filter(x=>x.per<per).length+1)+"위 / 유료 "+(all.length+1)+"개";$("tsInc").checked=!!st.tsInc}
 $("tsInc").onchange=e=>{st.tsInc=e.target.checked;calc()};
 function cbAuto(){const need=lastC.short;if(!need)return;const it=P.filter(p=>p[1]==="결제").map(item);const firstOK=x=>st.first&&FB[x.name]&&!(st.q[x.name]>0);
@@ -1058,9 +1114,9 @@ function coinRefill(){P.forEach(p=>{if(p[1]==="결제")delete st.q[p[0]]});rows(
 function budPlan(B0){const r=rate(),own=+st.own||0,U=[],ON=k=>(st.budOne||{})[k]!==false;
 P.map(item).filter(x=>x.type!=="결제"&&x.pulls>0).forEach(x=>{const fb_=AKB[x.name]||0;for(let k=0;k<x.max;k++)U.push({k:"q",n:x.name,lab:x.name,cash:x.cash,coin:x.coin,free:fb_,pl:x.pulls,pl0:x.pulls-fb_/150})});
 U.push({k:"bp",lab:"펑펑 화로",cash:B[1][1],coin:0,pl:BP.lim+BP.ruta/150});
-if(ON("cg"))for(let k=1;k<=5;k++){const a=cgUpTo(k),b=k===1?{pay:0,lim:0,ruta:0}:cgUpTo(k-1);U.push({k:"cg",lv:k,lab:"연속 선물 팩 "+k+"회차 구매 ("+(k===1?"I~IV":RN[3*k-1]+"~"+RN[3*k+1])+"단계)",cash:a.pay-b.pay,coin:0,pl:(a.lim-b.lim)+(a.ruta-b.ruta)/150})}
+if(CG_ON&&ON("cg"))for(let k=1;k<=5;k++){const a=cgUpTo(k),b=k===1?{pay:0,lim:0,ruta:0}:cgUpTo(k-1);U.push({k:"cg",lv:k,lab:"연속 선물 팩 "+k+"회차 구매 ("+(k===1?"I~IV":RN[3*k-1]+"~"+RN[3*k+1])+"단계)",cash:a.pay-b.pay,coin:0,pl:(a.lim-b.lim)+(a.ruta-b.ruta)/150})}
 if(st.budCust)(st.cust||[]).forEach((c,i)=>{const pl=c.lim+c.ruta/150;if(pl>0)for(let j=0;j<c.max;j++)U.push({k:"cu",i,lab:c.name+" (직접)",cash:c.cur==="aka"?0:c.price,coin:c.cur==="aka"?c.price:0,pl})});
-if(ON("ts"))U.push({k:"ts",lab:"타임 세일 팩",cash:1400,coin:0,pl:10});if(ON("cp"))U.push({k:"cp",lab:"동반자 보물",cash:CP.price,coin:0,pl:CP.lim+CP.ruta/150});
+if(TS_ON&&ON("ts"))U.push({k:"ts",lab:"타임 세일 팩",cash:1400,coin:0,pl:10});if(ON("lk"))U.push({k:"lk",lab:"행운맞이 출석 보너스",cash:5700,coin:0,free:240,pl:5+240/150,pl0:5});if(ON("hb")){U.push({k:"hb",n:"r",lab:"홍백 복주머니-붉은 (무료)",cash:0,coin:0,pl:2.65});for(let j=0;j<3;j++)U.push({k:"hb",n:"w",lab:"홍백 복주머니-하얀",cash:22000,coin:0,pl:60.045/3})}if(ON("cp"))U.push({k:"cp",lab:"동반자 보물",cash:CP.price,coin:0,pl:CP.lim+CP.ruta/150});
 if(ON("nb"))NB.forEach(x=>{if(x[1]==="aka"&&x[3])U.push({k:"nb",n:x[0],lab:x[0],cash:0,coin:x[2],pl:x[3]})});
 {const ex=new Set(st.budEx||[]);for(let i=U.length-1;i>=0;i--)if(ex.has(U[i].lab))U.splice(i,1)}U.forEach(u=>u.per=(u.cash+u.coin*r)/u.pl);U.sort((a,b)=>a.per-b.per);
 let cash=0,coin=0,cg=0,free=0;const sel=[];const fb=st.budBp|0;if(fb){cash=B[fb][1];sel.push({k:"bp",bp:fb,lab:B[fb][0],cash:B[fb][1],coin:0,pl:BP.lim+BP.ruta/150})}const costOf=(c,k,f)=>c+coinBest(Math.max(0,Math.max(0,k-own)-f),()=>true,!!st.budTruck).cost;
@@ -1074,16 +1130,16 @@ const g={};R.sel.forEach(u=>{const key=u.lab;g[key]=g[key]||{n:0,cash:0,coin:0,p
 const cq=Object.entries(R.cb.q).map(([n,c])=>`${N(NOM[n])}코인 ×${c}`).join(" · ");
 $("budOut").innerHTML=`<div class="budres"><div class="budsum"><div><span>실 결제</span><b>${W(R.tot)}</b></div><div><span>한정 뽑기</span><b>${N(R.pl,1)}회</b></div><div><span>1회당</span><b>${R.pl?W(R.tot/R.pl):"–"}</b></div><div><span>남는 예산</span><b>${W(B0-R.tot)}</b></div></div>`+
 (R.sel.length?Object.entries(g).map(([k,v])=>`<div class="bl"><span>${esc(k)}${v.n>1?" ×"+v.n:""}${v.fixed?"":` <button type="button" class="budx" data-ex="${esc(k)}" aria-label="${esc(k)} 빼기">빼기</button>`}</span><small>${v.cash?W(v.cash):""}${v.cash&&v.coin?" + ":""}${v.coin?"코인 "+N(v.coin):""}${!v.cash&&!v.coin?"무료":""} · ${N(v.pl,1)}회</small></div>`).join(""):'<div class="empty">이 예산으로 살 수 있는 상품이 없어요.</div>')+
-(R.coin?`<div class="bl"><span>필요 코인 ${N(R.coin)} (보유 ${N(+st.own||0)}${R.free?" + 월정액 즉시 "+N(R.free):""})</span><small>${cq?"코인 상품: "+cq+" · "+W(R.cb.cost)+(R.spare?" · 남는 코인 "+N(R.spare)+"은 뽑기 환산에 포함":"")+(R.extra?" · 남는 예산으로 1트럭 "+R.extra+"개 더":""):"보유 코인으로 충분"}</small></div>`:"")+
+(R.coin?`<div class="bl"><span>필요 코인 ${N(R.coin)} (보유 ${N(+st.own||0)}${R.free?" + 패키지 즉시 "+N(R.free):""})</span><small>${cq?"코인 상품: "+cq+" · "+W(R.cb.cost)+(R.spare?" · 남는 코인 "+N(R.spare)+"은 뽑기 환산에 포함":"")+(R.extra?" · 남는 예산으로 1트럭 "+R.extra+"개 더":""):"보유 코인으로 충분"}</small></div>`:"")+
 ((st.budEx||[]).length?`<div class="budexl"><span>뺀 상품</span>${st.budEx.map(k=>`<button type="button" data-un="${esc(k)}" aria-label="${esc(k)} 되돌리기">${esc(k)} ↺</button>`).join("")}<button type="button" data-un="*">모두 되돌리기</button></div>`:"")+`<button type="button" class="btn add" id="budApply" style="width:100%;margin-top:10px">이 플랜을 구매 플랜에 적용</button></div>`;
-$("budApply").onclick=()=>{const R=BUD;st.q={};st.s={};st.z={};st.nb={};st.bp=0;xApply({});R.sel.forEach(u=>{if(u.k==="q")st.q[u.n]=(st.q[u.n]||0)+1;else if(u.k==="bp")st.bp=u.bp||1;else if(u.k==="cg")st.cg=Math.max(st.cg|0,u.lv);else if(u.k==="ts")st.tsInc=true;else if(u.k==="cp")st.cpInc=true;else if(u.k==="nb")st.nb[u.n]=1;else if(u.k==="cu"&&st.cust[u.i])st.cust[u.i].q=(st.cust[u.i].q|0)+1});Object.assign(st.q,R.cb.q);syncX();rows();$("budOut").insertAdjacentHTML("beforeend",'<p class="note" role="status">구매 플랜에 적용했어요. 코인 상품은 코인 구매 탭에 담겼어요. <button type="button" class="lk" onclick="setTab(\'plan\')">구매 플랜 보기 ›</button></p>')}}
+$("budApply").onclick=()=>{const R=BUD;st.q={};st.s={};st.z={};st.nb={};st.bp=0;xApply({});R.sel.forEach(u=>{if(u.k==="q")st.q[u.n]=(st.q[u.n]||0)+1;else if(u.k==="bp")st.bp=u.bp||1;else if(u.k==="cg")st.cg=Math.max(st.cg|0,u.lv);else if(u.k==="ts")st.tsInc=true;else if(u.k==="lk")st.lkInc=true;else if(u.k==="hb"){if(u.n==="r")st.hbRed=true;else st.hbW=Math.min(3,(st.hbW|0)+1)}else if(u.k==="cp")st.cpInc=true;else if(u.k==="nb")st.nb[u.n]=1;else if(u.k==="cu"&&st.cust[u.i])st.cust[u.i].q=(st.cust[u.i].q|0)+1});Object.assign(st.q,R.cb.q);syncX();rows();$("budOut").insertAdjacentHTML("beforeend",'<p class="note" role="status">구매 플랜에 적용했어요. 코인 상품은 코인 구매 탭에 담겼어요. <button type="button" class="lk" onclick="setTab(\'plan\')">구매 플랜 보기 ›</button></p>')}}
 $("budQuick").innerHTML='<button type="button" data-v="0" class="z">0원 초기화</button>'+[10000,30000,50000,100000,200000,300000,500000,1000000].map(v=>`<button type="button" data-v="${v}">+${v>=10000?N(v/10000)+"만원":W(v)}</button>`).join("");
 $("budOut").addEventListener("click",e=>{const x=e.target.closest("[data-ex]"),u=e.target.closest("[data-un]");if(x){st.budEx=[...new Set([...(st.budEx||[]),x.dataset.ex])];budShow()}else if(u){st.budEx=u.dataset.un==="*"?[]:(st.budEx||[]).filter(k=>k!==u.dataset.un);budShow()}});
 $("budQuick").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(!b)return;const v=+b.dataset.v;$("budIn").value=v?Math.max(0,+$("budIn").value||0)+v:"";budShow()});
 {const bf=$("budFirst"),bt=$("budTruck");bf.checked=!!st.first;bt.checked=!!st.budTruck;bf.onchange=()=>{st.first=bf.checked;$("fFirst").checked=st.first;rows();budShow()};bt.onchange=()=>{st.budTruck=bt.checked;save();budShow()};document.querySelectorAll("input[name=budBp]").forEach(r=>{r.checked=+r.value===(st.budBp|0);r.onchange=()=>{st.budBp=+r.value;save();budShow()}});document.querySelectorAll("[data-one]").forEach(c=>{const k=c.dataset.one;c.checked=(st.budOne||{})[k]!==false;c.onchange=()=>{st.budOne={...(st.budOne||{}),[k]:c.checked};save();budShow()}});const bc=$("budCust");bc.checked=!!st.budCust;bc.onchange=()=>{st.budCust=bc.checked;save();budShow()};}
 $("budGo").onclick=budShow;$("budIn").addEventListener("keydown",e=>{if(e.key==="Enter")budShow()});if(st.bud)$("budIn").value=st.bud;
 $("cgMinus").onclick=()=>{st.cg=Math.max(0,(st.cg|0)-1);cgR();calc()};$("cgPlus").onclick=()=>{st.cg=Math.min(5,(st.cg|0)+1);cgR();calc()};
-const plSub=k=>{st.plSub=["pkg","bp","cg","ts","cp","sk","en","cu"].includes(k)?k:"pkg";[["cu","plCu"],["pkg","plPkg"],["bp","plBp"],["cg","plCg"],["ts","plTs"],["cp","plCp"],["sk","plSk"],["en","plEn"]].forEach(([a,id])=>$(id).hidden=a!==st.plSub);document.querySelectorAll("#plSub [data-pl]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.pl===st.plSub));if(st.plSub==="cp")cpR();if(st.plSub==="cg")cgR();if(st.plSub==="ts")tsR();if(st.plSub==="cu")cuR();if(st.plSub==="sk")skR();if(st.plSub==="en")energy();save()};
+const plSub=k=>{st.plSub=["pkg","bp","hb","lk","cp","sk","en","cu"].includes(k)?k:"pkg";[["lk","plLk"],["hb","plHb"],["cu","plCu"],["pkg","plPkg"],["bp","plBp"],["cg","plCg"],["ts","plTs"],["cp","plCp"],["sk","plSk"],["en","plEn"]].forEach(([a,id])=>$(id).hidden=a!==st.plSub);document.querySelectorAll("#plSub [data-pl]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.pl===st.plSub));if(st.plSub==="cp")cpR();if(st.plSub==="cg")cgR();if(st.plSub==="ts")tsR();if(st.plSub==="hb")hbR();if(st.plSub==="lk")lkR();if(st.plSub==="cu")cuR();if(st.plSub==="sk")skR();if(st.plSub==="en")energy();save()};
 $("plSub").addEventListener("click",e=>{const b=e.target.closest("[data-pl]");if(b)plSub(b.dataset.pl)});
 plSub(location.hash==="#companion"?"cp":location.hash==="#skins"?"sk":location.hash==="#energy"?"en":"pkg");
 $("nowGo").onclick=()=>{setTab("pick");pkSub("sim");$("tabPick").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"})};
@@ -1120,8 +1176,8 @@ $("skAll").onchange=e=>{st.sk={};if(e.target.checked)SK.forEach(x=>st.sk[x[0]]=1
 setTab(location.hash==="#pickup"?"pick":location.hash==="#energy"?"plan":location.hash==="#wish"?"wi":location.hash==="#cumulative"?"cum":location.hash==="#companion"?"plan":location.hash==="#skins"?"plan":location.hash==="#contact"?"qa":location.hash==="#coin"?"coin":location.hash==="#budget"?"bud":(st.tab||"plan"));
 const ff=$("fFirst");ff.checked=!!st.first;ff.onchange=()=>{st.first=ff.checked;const b=$("budFirst");if(b)b.checked=st.first;rows()};
 const syncX=()=>{try{cgR();tsR();cuR()}catch(e){}$("cInc").checked=!!st.cInc;$("eInc").checked=!!st.eInc;$("wInc").checked=!!st.wInc;$("cpInc").checked=!!st.cpInc;energy();wish();skR()};
-$("pReset").onclick=()=>{st.q={};st.s={};st.z={};st.nb={};st.bp=0;st.eN=0;st.eInc=true;st.wN=0;st.wInc=true;st.cInc=true;st.sk={};st.cpInc=false;st.cg=0;st.tsInc=false;(st.cust||[]).forEach(c=>c.q=0);syncX();rows()};
-$("pWhale").onclick=()=>{st.q={};P.forEach(x=>{if(x[1]!=="결제")st.q[x[0]]=x[9]});st.s={};S.forEach(x=>st.s[x[0]]=x[6]);st.z={};Z.forEach(x=>st.z[x[0]]=x[6]);st.nb={};NB.forEach(x=>st.nb[x[0]]=1);st.bp=2;st.eN=(st.eCost||ECOST).length;st.eInc=true;st.wN=13;st.wInc=true;st.sk={};SK.forEach(x=>st.sk[x[0]]=1);st.cpInc=true;st.cg=5;st.tsInc=true;syncX();rows();cbAuto()};
+$("pReset").onclick=()=>{st.q={};st.s={};st.z={};st.nb={};st.bp=0;st.eN=0;st.eInc=true;st.wN=0;st.wInc=true;st.cInc=true;st.sk={};st.cpInc=false;st.cg=0;st.tsInc=false;st.lkInc=false;st.hbRed=false;st.hbW=0;(st.cust||[]).forEach(c=>c.q=0);syncX();rows()};
+$("pWhale").onclick=()=>{st.q={};P.forEach(x=>{if(x[1]!=="결제")st.q[x[0]]=x[9]});st.s={};S.forEach(x=>st.s[x[0]]=x[6]);st.z={};Z.forEach(x=>st.z[x[0]]=x[6]);st.nb={};NB.forEach(x=>st.nb[x[0]]=1);st.bp=2;st.eN=(st.eCost||ECOST).length;st.eInc=true;st.wN=13;st.wInc=true;st.sk={};SK.forEach(x=>st.sk[x[0]]=1);st.cpInc=true;st.hbRed=true;st.hbW=3;st.lkInc=true;st.cg=5;st.tsInc=true;syncX();rows();cbAuto()};
 rows();
 }
 </script>
